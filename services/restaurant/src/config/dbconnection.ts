@@ -1,4 +1,3 @@
-
 import mongoose from "mongoose";
 
 const connectDB = async () => {
@@ -10,7 +9,6 @@ const connectDB = async () => {
         console.log("Connected to database:", mongoose.connection.name);
 
         const db = mongoose.connection.db;
-
         if (!db) {
             throw new Error("Database connection is not available");
         }

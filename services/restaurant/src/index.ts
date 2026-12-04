@@ -6,6 +6,7 @@ import path from "path";
 
 import restaurantRoutes from "./routes/restaurant.js";
 import menuItemRoutes from "./routes/menuItem.js";
+import addressRoutes from "./routes/address.js";
 
 dotenv.config();
 
@@ -22,6 +23,7 @@ app.use("/uploads", express.static(path.join(process.cwd(), "uploads")));
 
 app.use("/api/restaurant", restaurantRoutes);
 app.use("/api/menu-item", menuItemRoutes);
+app.use("/api/address", addressRoutes);
 
 const PORT = process.env.PORT || 5001;
 const startServer = async () => {
